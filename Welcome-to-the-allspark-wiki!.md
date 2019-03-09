@@ -1,1 +1,0 @@
-This wiki presents different topics concerning allspark technical designs. 
