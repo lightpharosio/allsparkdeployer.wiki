@@ -21,13 +21,13 @@ Terraform is used to deploy  the Virtual Machine where the Main Box should be de
 
 ---
 **NOTE**
-Terraform deployment is not yet available in the current allspark release.
 ---
+Terraform deployment is not yet available in the current allspark release.
 
 ### ElasticSpark
 Based on the same deployment scripts ElasticSpark deployments provide to split each components in multiple Virtual Machines in order to provide more elasticity and scalability based also on autoscaling mechanism managed by terraform.
 
 ---
 **NOTE**
-ElasticSpark is not yet released. The solution is under analysis for a possible developpment of this deployment model.
 ---
+ElasticSpark is not yet released. The solution is under analysis for a possible developpment of this deployment model.
