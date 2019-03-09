@@ -1,4 +1,3 @@
-***
 The project have started from a simple statement: 
 * Muliple different type of projects (Cloud natives apps design to classic operation automation)
 * Multiple type of hosting (Classic VMWare infrastructure, passing to different type of private cloud solution to public cloud hosting)
