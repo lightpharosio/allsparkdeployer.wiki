@@ -3,7 +3,9 @@ Edit the file hosts to fit with your needs, like:
 Define the ansible_user (In this example we use a account named allspark)
 
 `[all]`
+
 `localhost ansible_connection=ssh ansible_user=allspark`
+
 ## Group_vars
 * Edit the file group_vars/all.yml to fit with your needs, like:
 * The allspark_root_domain to use your domain name (each component will be exposed as a subdomain).
@@ -11,7 +13,9 @@ Define the ansible_user (In this example we use a account named allspark)
 * Enable or disable component using their enabled boolean toggle.
 
 `allspark_monitoring:`
-  `enabled: true`
+
+`enabled: true`
+
 ## HTTPS
 In order to provide HTTPS, you can either :
 
@@ -34,7 +38,10 @@ You can customize the image or tag for a component by overriding the component_i
 * Add those variables to your group_vars/all.yml file.
 e.g: gitlab
 
-`   # Change gitlab-ce to gitlab-ee`
-   `gitlab_image: gitlab_ee`
-   `gitlab_tag: latest`
+`# Change gitlab-ce to gitlab-ee`
+
+`gitlab_image: gitlab_ee`
+
+`gitlab_tag: latest`
+
 You can access the complete list of available components in the roles/downloads/defaults/main.yml file.
