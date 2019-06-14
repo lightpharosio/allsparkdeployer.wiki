@@ -37,7 +37,7 @@ For wildcard and UCC certificates signing multiple domains, simply copy the file
 cp infra.allspark.localhost.pem chat.allspark.localhost
 ~~~~
 
-###Downloads
+### Downloads
 
 <aside class="notice">
 You can customize the image or tag for a component by overriding the component_image and component_tag, using either :
